@@ -334,3 +334,9 @@ THM{█████████████████████████�
 | 1 | Token from the hooked DLL + unsealed RC4 manifest | `THM{████████████████████████████████████████████████}` |
 
 Flag value omitted to keep this write-up spoiler-light.
+
+---
+
+## Series navigation
+
+[← SQ4](https://github.com/its-sparky/SQ4-AoC-2026-Hand-Me-Down_writeup) · [SQ6 →](https://github.com/its-sparky/SQ6-AoC-2026-The-Matryoshka_writeup)
